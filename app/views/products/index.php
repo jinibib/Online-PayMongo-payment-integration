@@ -4,28 +4,28 @@
     <meta charset="UTF-8">
     <title>Online Store - Products</title>
     <style>
-        body { margin:0; font-family: Inter, Arial, sans-serif; background:#0f1119; color:#fff; }
-        .app { max-width:1100px; margin:0 auto; padding:16px; }
-        .top { display:flex; justify-content:space-between; align-items:center; background:#1f2a48; border:1px solid #324d89; padding:12px 16px; border-radius:10px; margin-bottom:14px; }
-        .top a { color:#ffe5b8; text-decoration:none; margin-left:10px; font-weight:500; }
-        h1 { margin:0 0 10px; color:#ffad4d; }
+        body { margin:0; font-family: Inter, Arial, sans-serif; background:#ffffff; color:#111; }
+        .app { max-width:1100px; margin:0 auto; padding:16px; background:#fff; }
+        .top { display:flex; justify-content:space-between; align-items:center; background:#c62828; color:#fff; border:1px solid #b71c1c; padding:12px 16px; border-radius:10px; margin-bottom:14px; }
+        .top a { color:#fff; text-decoration:none; margin-left:10px; font-weight:500; }
+        h1 { margin:0 0 10px; color:#b71c1c; }
         .products{display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:14px;}
-        .product{background:#17204b; border:1px solid #324e9b; border-radius:12px; padding:12px; box-shadow:0 6px 16px rgba(0,0,0,0.3);}
-        .product img{width:100%; height:150px; object-fit:cover; border-radius:8px; border:1px solid #2b4f99;}
-        .product h3{margin:10px 0 4px; color:#fff;}
-        .product p{color:#d9e2ff; font-size:.95rem; margin:3px 0;}
-        .price{font-weight:700; color:#ffa84d; margin:8px 0;}
-        form{margin-top:8px; display:flex; gap:6px; align-items:center;}
-        input[type=number]{width:62px; border-radius:6px; background:#1a2c67; color:#fff; border:1px solid #4f79d8; padding:4px 6px;}
-        button{border:none; border-radius:8px; background:#ff9400; color:#1f1b16; font-weight:700; padding:8px 10px; cursor:pointer;}
-        button:hover{background:#ffb250;}
-        .badge{display:inline-block; margin-top:6px; background:#223f8d; color:#f8f9ff; font-size:.78rem; padding:3px 8px; border-radius:4px;}
+        .product{background:#fff; border:1px solid #ddd; border-radius:12px; padding:12px; box-shadow:0 4px 10px rgba(0,0,0,0.08);}
+        .product img{width:100%; height:150px; object-fit:cover; border-radius:8px; border:1px solid #eee;}
+        .product h3{margin:10px 0 4px; color:#111;}
+        .product p{color:#333; font-size:.95rem; margin:3px 0;}
+        .price{font-weight:700; color:#d84315; margin:8px 0;}
+        form{margin-top:8px; display:flex; gap:6px; align-items:center; flex-wrap:wrap;}
+        input[type=number]{width:62px; border-radius:6px; background:#fff; color:#111; border:1px solid #ccc; padding:4px 6px;}
+        button{border:none; border-radius:8px; background:#d84315; color:#fff; font-weight:700; padding:8px 10px; cursor:pointer;}
+        button:hover{background:#ff5722;}
+        .badge{display:inline-block; margin-top:6px; background:#ffe0b2; color:#bf360c; font-size:.78rem; padding:3px 8px; border-radius:4px; font-weight:600;}
     </style>
 </head>
 <body>
     <div class="app">
         <div class="top">
-            <div style="font-size:1.06rem; font-weight:700; color:#ffb86b;">Shopeping Onine Store
+            <div style="font-size:1.06rem; font-weight:700; color:#ffb86b;">Jensktiktok Onine Store
             </div>
             <div>
                 <?php if (!empty($_SESSION['user'])): ?>

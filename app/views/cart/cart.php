@@ -4,20 +4,20 @@
     <meta charset="UTF-8">
     <title>Your Cart</title>
     <style>
-        body { background:#090f24; color:#e9efff; font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin:0; }
-        .app { max-width:900px; margin:0 auto; padding:18px; }
-        .top { margin-bottom:20px; padding:12px; background:#102b5e; border:1px solid #2b4f97; border-radius:8px; }
-        .top a { color:#cfdcff; margin-left:10px; text-decoration:none; }
-        h1 { margin:0 0 14px; }
-        .item { background:#1d2f59; border:1px solid #3f5fba; border-radius:10px; padding:12px; margin:12px 0; display:grid; grid-template-columns:120px 1fr auto; gap:12px; align-items:center; }
-        .item img { width:120px; height:90px; object-fit:cover; border-radius:8px; border:1px solid #4d70c8; }
-        .item-info { color:#e9f0ff; }
+        body { background:#fff; color:#111; font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin:0; }
+        .app { max-width:900px; margin:0 auto; padding:18px; background:#fff; }
+        .top { margin-bottom:20px; padding:12px; background:#d32f2f; color:#fff; border:1px solid #b71c1c; border-radius:8px; }
+        .top a { color:#fff; margin-left:10px; text-decoration:none; }
+        h1 { margin:0 0 14px; color:#b71c1c; }
+        .item { background:#fff; border:1px solid #eee; border-radius:10px; padding:12px; margin:12px 0; display:grid; grid-template-columns:120px 1fr auto; gap:12px; align-items:center; }
+        .item img { width:120px; height:90px; object-fit:cover; border-radius:8px; border:1px solid #ddd; }
+        .item-info { color:#111; }
         .item h3 { margin:0 0 5px; font-size:1rem; }
-        .item p { margin:3px 0; }
-        .actions { color:#ffd8a8; text-decoration:none; font-weight:600; }
-        .buy-btn{ margin-top:16px; border:none; border-radius:8px; background:#ff9500; color:#191919; font-weight:700; padding:10px 16px; cursor:pointer; }
-        .buy-btn:hover{ background:#ffb856; }
-        .header { margin-bottom:12px; padding:14px; border-radius:10px; background:#1f2f62; border:1px solid #3e5cb1; }
+        .item p { margin:3px 0; color:#333; }
+        .actions { color:#d32f2f; text-decoration:none; font-weight:600; }
+        .buy-btn{ margin-top:16px; border:none; border-radius:8px; background:#d32f2f; color:#fff; font-weight:700; padding:10px 16px; cursor:pointer; }
+        .buy-btn:hover{ background:#e53935; }
+        .header { margin-bottom:12px; padding:14px; border-radius:10px; background:#fbe9e7; border:1px solid #ffcdd2; color:#b71c1c; }
     </style>
 </head>
 <body>
